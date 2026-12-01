@@ -1792,3 +1792,10 @@ p {
   height: 100%;
   object-fit: contain;
 }
+
+/* Ajuste del tamaña de los iconos de redes sociales en la sección contactenos */
+.social-link svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
